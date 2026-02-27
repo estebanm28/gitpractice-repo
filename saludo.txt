@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-Hola desde main
-=======
-Hola desde feature/conflicto
->>>>>>> feature/conflicto
+Hola desde feature/conflicto 
